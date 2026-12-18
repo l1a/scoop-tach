@@ -1,18 +1,18 @@
 {
-    "version": "0.3.5",
+    "version": "0.3.6",
     "description": "Pure-Rust terminal system monitor with braille wave graphs and glow bars",
     "homepage": "https://github.com/l1a/tach",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/l1a/tach/releases/download/v0.3.5/tach-v0.3.5-windows-x86_64.zip",
-            "hash": "17bee389ba41f00516cad5df2ac9ecb77133bc913ea65a0a7239a696088ce451",
-            "extract_dir": "tach-v0.3.5-windows-x86_64"
+            "url": "https://github.com/l1a/tach/releases/download/v0.3.6/tach-v0.3.6-windows-x86_64.zip",
+            "hash": "4a3186807ccc6f3157819a13b5b929afa2b2d011092e7bacf5696b0fc51a2fe9",
+            "extract_dir": "tach-v0.3.6-windows-x86_64"
         },
         "arm64": {
-            "url": "https://github.com/l1a/tach/releases/download/v0.3.5/tach-v0.3.5-windows-aarch64.zip",
-            "hash": "0e2b0be285fc2a66fcc7d1456668316bae68fcae1c2418fc7c4bccb856ad2a11",
-            "extract_dir": "tach-v0.3.5-windows-aarch64"
+            "url": "https://github.com/l1a/tach/releases/download/v0.3.6/tach-v0.3.6-windows-aarch64.zip",
+            "hash": "e3d2328e976d1a998ec6d79f968e8e11f3c8dea6e2f1224c0d6dd4c089b102a5",
+            "extract_dir": "tach-v0.3.6-windows-aarch64"
         }
     },
     "bin": "bin\\tach.exe",
